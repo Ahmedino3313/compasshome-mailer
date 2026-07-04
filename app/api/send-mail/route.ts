@@ -28,7 +28,7 @@ export async function POST(request: NextRequest) {
             {
               resource_type: "raw",
               folder: "compass-home-documents",
-              public_id: file.name.replace(/\.[^/.]+$/, ""),
+              public_id: `${Date.now()}-${file.name.replace(/\.[^/.]+$/, "")}`,
             },
             (error, result) => {
               if (error) return reject(error);
