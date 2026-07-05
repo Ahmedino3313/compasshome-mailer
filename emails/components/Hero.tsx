@@ -3,7 +3,7 @@ import { theme } from "../utils/theme";
 
 type HeroProps = {
     customerName: string;
-    message: string;
+    message?: string;
 };
 
 export default function Hero({
@@ -29,13 +29,19 @@ export default function Hero({
 
             <Text
                 style={{
-                fontSize: "18px",
-                lineHeight: "32px",
-                color: theme.colors.text,
-                marginBottom: "24px",
+                    fontSize: "18px",
+                    lineHeight: "32px",
+                    color: theme.colors.text,
+                    marginBottom: "24px",
+                    textAlign: "justify"
                 }}
             >
-                {message}
+                {(message ?? "").split("\n").map((line, index, array) => (
+                    <span key={index}>
+                        {line}
+                        {index < array.length - 1 && <br />}
+                    </span>
+                ))}
             </Text>
 
             <Text
@@ -45,7 +51,7 @@ export default function Hero({
                 marginBottom: "8px",
                 }}
             >
-                Regards,
+                Best regards,
             </Text>
 
             <Text

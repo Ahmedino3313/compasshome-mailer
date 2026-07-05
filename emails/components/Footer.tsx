@@ -35,7 +35,7 @@ export default function Footer() {
             textAlign: "center",
             }}
         >
-            90 50 Ave, New York, NY 10011
+            90 5th Ave, New York, NY 10011
         </Text>
 
         {/* Social Icons */}
@@ -86,8 +86,8 @@ export default function Footer() {
             style={{
                 color: theme.colors.primary,
                 textDecoration: "none",
-                fontWeight: "600",
-                fontSize: "15px",
+                fontWeight: "500",
+                fontSize: "12px",
             }}
             >
             {config.website.replace("https://", "")}
@@ -102,7 +102,7 @@ export default function Footer() {
             margin: 0,
             }}
         >
-            © {new Date().getFullYear()} {config.companyName}. All rights reserved.
+            &copy; {new Date().getFullYear()} {config.companyName}. All rights reserved.
         </Text>
         </Section>
     );

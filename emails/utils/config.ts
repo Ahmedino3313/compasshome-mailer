@@ -1,7 +1,7 @@
 export const config = {
     companyName: "Compass Home",
 
-    website: "https://compasshome.info",
+    website: "https://compass.com",
 
     email: "hi@compasshome.info",
 
